@@ -446,8 +446,8 @@
         </div>
         <div class="rounded-2xl border border-white/80 bg-white p-1.5 shadow-[0_20px_45px_-30px_rgba(88,28,45,.55)]">
           <div class="relative aspect-[4/3] overflow-hidden rounded-[1.1rem] bg-rose-50">
-            <img src="images/11.webp" alt="Dr. Dess brightening face cream at Vision Cosmetics Mbarara" width="246" height="252" loading="eager" decoding="async" class="h-full w-full object-cover">
-            <span class="absolute bottom-2 left-2 rounded-full bg-white/90 px-2 py-1 text-[8px] font-extrabold uppercase tracking-wide text-stone-700 backdrop-blur">Brightening</span>
+            <img src="images/body.webp" alt="Dr. Dess brightening face cream at Vision Cosmetics Mbarara" width="246" height="252" loading="eager" decoding="async" class="h-full w-full object-cover">
+            <span class="absolute bottom-2 left-2 rounded-full bg-white/90 px-2 py-1 text-[8px] font-extrabold uppercase tracking-wide text-stone-700 backdrop-blur">Body Care</span>
           </div>
         </div>
         <div class="flex flex-col justify-between rounded-2xl bg-gradient-to-br from-rose-600 via-rose-700 to-fuchsia-700 p-4 text-white shadow-lg shadow-rose-700/25">
@@ -932,7 +932,7 @@
               <div class="flex flex-wrap items-start justify-between gap-2 border-b border-stone-100 pb-4">
                 <div>
                   <h3 class="font-display text-base font-extrabold text-stone-900">Skin care assessment form</h3>
-                  <p class="mt-1 text-[11px] leading-5 text-stone-500">Complete the four short steps below so we can understand your skin and recommend the right products. Fields marked <span class="font-bold text-rose-600">*</span> are required.</p>
+                  <p class="mt-1 text-[11px] leading-5 text-stone-500">Complete the five short steps below so we can understand your skin and recommend the right products. Fields marked <span class="font-bold text-rose-600">*</span> are required.</p>
                 </div>
                 <span class="rounded-full bg-emerald-50 px-2.5 py-1 text-[9px] font-extrabold uppercase tracking-[0.12em] text-emerald-700">Sends via WhatsApp</span>
               </div>
@@ -1063,7 +1063,115 @@
                 </fieldset>
 
                 <fieldset class="border-t border-stone-100 pt-5">
-                  <legend class="font-display text-sm font-extrabold text-stone-900">3. Your details</legend>
+                  <legend class="font-display text-sm font-extrabold text-stone-900">3. Skin care questionnaire</legend>
+                  <p class="mt-1 text-[11px] leading-5 text-stone-500">Please tick yes or no for every statement. Fields marked <span class="font-bold text-rose-600">*</span> are required.</p>
+
+                  <div id="enq-statements-group" class="mt-4" role="group" aria-labelledby="enq-statements-label" aria-describedby="enq-statements-error">
+                    <p id="enq-statements-label" class="text-xs font-bold leading-5 text-stone-800">Which, if any, of the following statements applies to you? <span class="text-rose-600">*</span></p>
+                    <p class="mt-1 text-[10px] leading-4 text-stone-400">Tick yes or no for every statement.</p>
+                    <div class="mt-3 space-y-2">
+                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
+                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                          <p id="enq-statement-a-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">A.</span> I have oily skin</p>
+                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-a-label">
+                            <label class="choice-pill"><input type="radio" name="enq-statement-a" value="Yes" class="form-check"> <span>Yes</span></label>
+                            <label class="choice-pill"><input type="radio" name="enq-statement-a" value="No" class="form-check"> <span>No</span></label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
+                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                          <p id="enq-statement-b-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">B.</span> I have acne</p>
+                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-b-label">
+                            <label class="choice-pill"><input type="radio" name="enq-statement-b" value="Yes" class="form-check"> <span>Yes</span></label>
+                            <label class="choice-pill"><input type="radio" name="enq-statement-b" value="No" class="form-check"> <span>No</span></label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
+                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                          <p id="enq-statement-c-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">C.</span> I have dry and dull skin</p>
+                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-c-label">
+                            <label class="choice-pill"><input type="radio" name="enq-statement-c" value="Yes" class="form-check"> <span>Yes</span></label>
+                            <label class="choice-pill"><input type="radio" name="enq-statement-c" value="No" class="form-check"> <span>No</span></label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
+                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                          <p id="enq-statement-d-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">D.</span> I have an even skin tone</p>
+                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-d-label">
+                            <label class="choice-pill"><input type="radio" name="enq-statement-d" value="Yes" class="form-check"> <span>Yes</span></label>
+                            <label class="choice-pill"><input type="radio" name="enq-statement-d" value="No" class="form-check"> <span>No</span></label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
+                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                          <p id="enq-statement-e-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">E.</span> I have wrinkles</p>
+                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-e-label">
+                            <label class="choice-pill"><input type="radio" name="enq-statement-e" value="Yes" class="form-check"> <span>Yes</span></label>
+                            <label class="choice-pill"><input type="radio" name="enq-statement-e" value="No" class="form-check"> <span>No</span></label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
+                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                          <p id="enq-statement-f-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">F.</span> I have pigmentation</p>
+                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-f-label">
+                            <label class="choice-pill"><input type="radio" name="enq-statement-f" value="Yes" class="form-check"> <span>Yes</span></label>
+                            <label class="choice-pill"><input type="radio" name="enq-statement-f" value="No" class="form-check"> <span>No</span></label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
+                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                          <p id="enq-statement-g-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">G.</span> I suffer from redness and sensitivity</p>
+                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-g-label">
+                            <label class="choice-pill"><input type="radio" name="enq-statement-g" value="Yes" class="form-check"> <span>Yes</span></label>
+                            <label class="choice-pill"><input type="radio" name="enq-statement-g" value="No" class="form-check"> <span>No</span></label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
+                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                          <p id="enq-statement-h-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">H.</span> I have brown spots from sun damage</p>
+                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-h-label">
+                            <label class="choice-pill"><input type="radio" name="enq-statement-h" value="Yes" class="form-check"> <span>Yes</span></label>
+                            <label class="choice-pill"><input type="radio" name="enq-statement-h" value="No" class="form-check"> <span>No</span></label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
+                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                          <p id="enq-statement-i-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">I.</span> I have sensitive skin that reacts to certain cosmetic or personal care products and environmental changes.</p>
+                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-i-label">
+                            <label class="choice-pill"><input type="radio" name="enq-statement-i" value="Yes" class="form-check"> <span>Yes</span></label>
+                            <label class="choice-pill"><input type="radio" name="enq-statement-i" value="No" class="form-check"> <span>No</span></label>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
+                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                          <p id="enq-statement-j-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">J.</span> Others; specify</p>
+                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-j-label">
+                            <label class="choice-pill"><input type="radio" name="enq-statement-j" value="Yes" class="form-check"> <span>Yes</span></label>
+                            <label class="choice-pill"><input type="radio" name="enq-statement-j" value="No" class="form-check"> <span>No</span></label>
+                          </div>
+                        </div>
+                        <div id="enq-other-specify-wrap" class="mt-2 hidden">
+                          <label for="enq-other-specify" class="block text-[10px] font-extrabold uppercase tracking-[0.14em] text-stone-600">Please specify <span class="text-rose-600">*</span></label>
+                          <input type="text" id="enq-other-specify" name="otherSpecify" maxlength="150" placeholder="e.g. Another skin concern" class="form-control mt-1.5" aria-describedby="enq-other-specify-error" disabled>
+                          <p id="enq-other-specify-error" class="field-error" role="alert"></p>
+                        </div>
+                      </div>
+                    </div>
+                    <p id="enq-statements-error" class="field-error" role="alert"></p>
+                  </div>
+                </fieldset>
+
+                <fieldset class="border-t border-stone-100 pt-5">
+                  <legend class="font-display text-sm font-extrabold text-stone-900">4. Your details</legend>
                   <div class="mt-3 grid gap-4 sm:grid-cols-2">
                     <div>
                       <label for="enq-name" class="block text-[10px] font-extrabold uppercase tracking-[0.14em] text-stone-600">Full name <span class="text-rose-600">*</span></label>
@@ -1121,7 +1229,7 @@
                 </fieldset>
 
                 <fieldset class="border-t border-stone-100 pt-5">
-                  <legend class="font-display text-sm font-extrabold text-stone-900">4. Before you send</legend>
+                  <legend class="font-display text-sm font-extrabold text-stone-900">5. Before you send</legend>
                   <div class="mt-3">
                     <label class="flex cursor-pointer items-start gap-2.5 rounded-xl border border-stone-200 bg-stone-50/60 p-3 text-[11px] leading-5 text-stone-600">
                       <input type="checkbox" id="enq-consent" name="consent" class="form-check" aria-describedby="enq-consent-error" required>
@@ -1913,29 +2021,20 @@ const PRODUCTS = [
     desc: 'Estelin sunscreen in blue packaging, formulated for lightweight daily sun protection.',
     wsMin: 12, wsPrice: 39000
   },
+
   {
     id: 52,
-    name: 'Glutathione & Vitamin C Whitening Face Cream',
-    category: 'Lightening',
-    categories: ['Lightening','Natural Products'],
-    price: 42000,
-    image: 'images/11.webp',
-    desc: 'Glutathione and vitamin C face cream for brightening, hydration, and a more radiant complexion.',
-    wsMin: 6, wsPrice: 36000
-  },
-  {
-    id: 53,
-    name: 'Vitamin C Cleanser 15%',
-    category: 'Lightening',
-    categories: ['Lightening','Skin Barrier Repair'],
+    name: 'Yass Vitamin C Cleanser 15%',
+    category: 'Brightening',
+    categories: ['Brightening','Skin Barrier Repair'],
     price: 40000,
     image: 'images/yv.webp',
     desc: 'Vitamin C cleanser that removes dirt and makeup while helping brighten dull skin.',
     wsMin: 12, wsPrice: 37000
   },
   {
-    id: 54,
-    name: 'Whitening Booster Vitamin C Toner',
+    id: 53,
+    name: 'Yass Vitamin C Booster Toner',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair'],
     price: 40000,
@@ -1944,7 +2043,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 35000
   },
   {
-    id: 55,
+    id: 54,
     name: 'Vitamin C Glow Essence 15%',
     category: 'Brightening',
     categories: ['Brightening','Natural Products','Skin Barrier Repair'],
@@ -1954,7 +2053,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 31000
   },
   {
-    id: 56,
+    id: 55,
     name: 'Coffee Whitening Salt Bath Spa Scrub',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -1964,7 +2063,7 @@ const PRODUCTS = [
     wsMin: 24, wsPrice: 15000
   },
   {
-    id: 57,
+    id: 56,
     name: 'Go Clean Exfoliating Purifying Soap',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -1974,7 +2073,7 @@ const PRODUCTS = [
     wsMin: 24, wsPrice: 20000
   },
   {
-    id: 58,
+    id: 57,
     name: 'Snail White Cream',
     category: 'Lightening',
     categories: ['Lightening'],
@@ -1984,7 +2083,7 @@ const PRODUCTS = [
     wsMin: 24, wsPrice: 24000
   },
   {
-    id: 59,
+    id: 58,
     name: 'Sky Beauty Soap',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -1994,7 +2093,7 @@ const PRODUCTS = [
     wsMin: 24, wsPrice: 10000
   },
   {
-    id: 60,
+    id: 59,
     name: 'U BEAUTY Turmeric Repair Serum',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair'],
@@ -2004,17 +2103,17 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 20000
   },
   {
-    id: 61,
+    id: 60,
     name: 'Dr. Davey Licorice Root Extra Brightening Serum',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair'],
     price: 30000,
     image: 'images/licoriceA.webp',
-    desc: 'Calms Imflimation and delivers a smoother-looking skin.',
+    desc: 'Calms Inflammation and delivers a smoother-looking skin.',
     wsMin: 12, wsPrice: 30000
   },
   {
-    id: 62,
+    id: 61,
     name: 'Amara Natural Glow Aragan Moisturizing Hand & Body Lotion',
     category: 'Brightening',
     categories: ['Brightening'],
@@ -2024,7 +2123,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 40000
   },
   {
-    id: 63,
+    id: 62,
     name: 'Amara Natural Glow Body Milk with Coconut Milk, Oat Milk and Canola Oil',
     category: 'Brightening',
     categories: ['Brightening'],
@@ -2034,7 +2133,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 30000
   },
   {
-    id: 64,
+    id: 63,
     name: 'MOOYAM Aloe Vera Eye Serum',
     category: 'Natural Products',
     categories: ['Natural Products'],
@@ -2044,7 +2143,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 40000
   },
   {
-    id: 65,
+    id: 64,
     name: 'Infini Clear - Crème Clarifiante / Clarifying Cream',
     category: 'Lightening',
     categories: ['Lightening'],
@@ -2054,7 +2153,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 24000
   },
   {
-    id: 66,
+    id: 65,
     name: 'U BEAUTY Coffee Exfoliating Shower Gel',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -2065,17 +2164,17 @@ const PRODUCTS = [
   },
   
   {
-    id: 67,
+    id: 66,
     name: 'Cosmo Classic Glycerin Lotion',
     category: 'Brightening',
     categories: ['Brightening'],
     price: 18000,
-    image: 'images/cosmo222.webp',
+    image: 'images/cosmo555.webp',
     desc: 'Classic glycerin body lotion for long-lasting hydration and smooth skin.',
     wsMin: 12, wsPrice: 15000
   },
   {
-    id: 68,
+    id: 67,
     name: 'H+ Paris Crystalline Lightening Lotion',
     category: 'Lightening',
     categories: ['Lightening'],
@@ -2085,7 +2184,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 100000
   },
   {
-    id: 69,
+    id: 68,
     name: 'Dream Skin Lightening Lotion',
     category: 'Lightening',
     categories: ['Lightening'],
@@ -2095,7 +2194,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 21000
   },
   {
-    id: 70,
+    id: 69,
     name: 'Sky Hair Shampoo',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2105,7 +2204,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 25000
   },
   {
-    id: 71,
+    id: 70,
     name: 'Sky Anti-Dandruff & Anti-Itch Ointment',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2115,7 +2214,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 8000
   },
   {
-    id: 72,
+    id: 71,
     name: 'Kojic Acid & Niacinamide Brightening Exfoliating Gel',
     category: 'Brightening',
     categories: ['Brightening'],
@@ -2125,7 +2224,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 16500
   },
   {
-    id: 73,
+    id: 72,
     name: 'Rexon London Oxygen Series -Olive Moisturizing & Soothing Jelly',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -2135,7 +2234,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 19500
   },
   {
-    id: 74,
+    id: 73,
     name: 'Rexon London Oxygen Series -Lavender Moisturizing & Soothing Jelly',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -2145,7 +2244,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 19500
   },
 {
-    id: 75,
+    id: 74,
     name: 'Rexon London Oxygen Series -Rose Moisturizing & Soothing Jelly',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -2155,7 +2254,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 19500
 },
 {
-    id: 76,
+    id: 75,
     name: 'Rexon London Oxygen Series -Oud Moisturizing & Soothing Jelly',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -2165,7 +2264,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 19500
 },
 {
-    id: 77,
+    id: 76,
     name: 'Rexon London Oxygen Series -Aloe Vera Moisturizing & Soothing Jelly',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -2175,7 +2274,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 19500
 },
 {
-    id: 78,
+    id: 77,
     name: 'Rexon London Pomegranate Face & Body Scrub',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -2185,7 +2284,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 19500
 },
 {
-    id: 79,
+    id: 78,
     name: 'Rexon London Licorice extract Face & Body Scrub',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -2195,7 +2294,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 19500
 },
 {
-    id: 80,
+    id: 79,
     name: 'Rexon London Turmeric extract Face & Body Scrub',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -2205,7 +2304,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 19500
 },
 {
-  id: 81,
+  id: 80,
     name: 'Rexon London Strawberry extract Face & Body Scrub',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -2215,7 +2314,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 19500
 },
 {
-  id: 82,
+  id: 81,
     name: 'White Secret - Lightening Body Lotion',
     category: 'Lightening',
     categories: ['Lightening'],
@@ -2225,7 +2324,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 19500
 },
 {
-  id: 83,
+  id: 82,
     name: 'Lemon Clear - Crème Traitante Eclaircissante',
     category: 'Lightening',
     categories: ['Lightening'],
@@ -2235,7 +2334,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 19500
 },
 {
-  id: 84,
+  id: 83,
     name: 'Dove Body Love Essential Care Body Lotion',
     category: 'Sensitive Skin',
     categories: ['Sensitive Skin'],
@@ -2245,7 +2344,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 19500
 },
 { 
-  id:85,
+  id: 84,
   name: 'Kojic Acid Exfoliating French Form',
   category: 'Lightening',
   categories: ['Lightening'],
@@ -2255,7 +2354,7 @@ const PRODUCTS = [
   wsMin: 6, wsPrice: 19500
 },
 {
-  id:86,
+  id: 85,
   name: 'Cosmo Aloe Vera Soothing Gel',
   category: 'Natural Products',
   categories: ['Natural Products'],
@@ -2265,7 +2364,7 @@ const PRODUCTS = [
   wsMin: 6, wsPrice: 19500
 },
 {
-  id:87,
+  id:86,
   name: 'Estelin Spots Fading Face Serum',
   category: 'Skin Barrier Repair',
   categories: ['Skin Barrier Repair'],
@@ -2275,7 +2374,7 @@ const PRODUCTS = [
   wsMin: 6, wsPrice: 19500
 },
 {
-  id:88,
+  id:87,
   name: 'GuaJing Beauty Kojic Acid Face Cream',
   category: 'Lightening',
   categories: ['Lightening'],
@@ -2285,7 +2384,7 @@ const PRODUCTS = [
   wsMin: 6, wsPrice: 19500
 },
   {
-  id:89,
+  id:88,
   name: 'Dream Skin Lightening Lotion Anti-spots corrector',
   category: 'Lightening',
   categories: ['Lightening'],
@@ -2295,7 +2394,7 @@ const PRODUCTS = [
   wsMin: 6, wsPrice: 19500
 },
   {
-  id:90,
+  id:89,
   name: 'Fogg Master Perfume Spray ',
   category: 'Fragrances',
   categories: ['Fragrances'],
@@ -2305,7 +2404,7 @@ const PRODUCTS = [
   wsMin: 6, wsPrice: 9000
 },
   {
-  id:91,
+  id:90,
   name: 'RDL Avocado Moisturizing Hand & Body Lotion',
   category: 'Natural Products',
   categories: ['Natural Products'],
@@ -2315,7 +2414,7 @@ const PRODUCTS = [
   wsMin: 6, wsPrice: 19500
 },
   {
-  id:92,
+  id:91,
   name: 'RDL Papaya Whitening Hand & Body Lotion',
   category: 'Natural Products',
   categories: ['Natural Products'],
@@ -2325,7 +2424,7 @@ const PRODUCTS = [
   wsMin: 6, wsPrice: 19500
 },
   {
-  id:93,
+  id:92,
   name: 'U BEAUTY Hacinamide Whitening Exfoliating Gel',
   category: 'Personal Hygiene & Grooming',
   categories: ['Personal Hygiene & Grooming'],
@@ -2335,7 +2434,7 @@ const PRODUCTS = [
   wsMin: 6, wsPrice: 19500
 },
     {
-  id:94,
+  id:93,
   name: 'Olay Vitamin C Brightening Body Lotion',
   category: 'Brightening',
   categories: ['Brightening'],
@@ -2345,7 +2444,7 @@ const PRODUCTS = [
   wsMin: 6, wsPrice: 19500
 },
     {
-  id:95,
+  id:94,
   name: 'O`Carly Turmeric Vitamin C Super Whitening Anti-Acne & Skin Repair Lotion ',
   category: 'Skin Barrier Repair',
   categories: ['Skin Barrier Repair'],
@@ -2355,7 +2454,7 @@ const PRODUCTS = [
   wsMin: 6, wsPrice: 160000
 },
     {
-  id:96,
+  id:95,
   name: 'DR. DESS Aloevera Moisturizer',
   category: 'Natural Products',
   categories: ['Natural Products'],
@@ -2365,7 +2464,7 @@ const PRODUCTS = [
   wsMin: 6, wsPrice: 50000
 },
   {
-    id: 97,
+    id: 96,
     name: 'Ultra Expression Braid',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2375,7 +2474,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 8500
   },
   {
-    id: 98,
+    id: 97,
     name: 'Lumina',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2385,7 +2484,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 35000
   },
   {
-    id: 99,
+    id: 98,
     name: 'Zanzi Braid',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2395,7 +2494,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 5000
   },
   {
-    id: 100,
+    id: 99,
     name: 'Darling',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2405,7 +2504,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 11500
   },
   {
-    id: 101,
+    id: 100,
     name: 'Ruby',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2415,7 +2514,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 14000
   },
   {
-    id: 102,
+    id: 101,
     name: 'Enigma',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2425,7 +2524,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 25000
   },
   {
-    id: 103,
+    id: 102,
     name: 'Barbra',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2435,7 +2534,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 25000
   },
   {
-    id: 104,
+    id: 103,
     name: 'Passion Twist',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2445,7 +2544,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 25000
   },
   {
-    id: 105,
+    id: 104,
     name: 'Natural Twist',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2455,7 +2554,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 17000
   },
   {
-    id: 106,
+    id: 105,
     name: 'Bone Straight Braid',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2465,7 +2564,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 18000
   },
   {
-    id: 107,
+    id: 106,
     name: 'Miami Curls',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2475,7 +2574,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 18000
   },
   {
-    id: 108,
+    id: 107,
     name: 'Havana Curls',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2485,7 +2584,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 17000
   },
   {
-    id: 109,
+    id: 108,
     name: 'Hi Yaki Plus Braids',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2495,7 +2594,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 5000
   },
   {
-    id: 110,
+    id: 109,
     name: 'Sheela Locs',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2505,7 +2604,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 40000
   },
   {
-    id: 111,
+    id: 110,
     name: 'Mimi Twist',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2515,7 +2614,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 14500
   },
   {
-    id: 112,
+    id: 111,
     name: 'Abba Curls',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2525,7 +2624,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 17500
   },
   {
-    id: 113,
+    id: 112,
     name: 'Mimi Twist Premium',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2535,7 +2634,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 14500
   },
   {
-    id: 114,
+    id: 113,
     name: 'Pony Braid Short Curls',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2545,7 +2644,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 12000
   },
   {
-    id: 115,
+    id: 114,
     name: 'Darling Pony Curls',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2555,7 +2654,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 12000
   },
   {
-    id: 116,
+    id: 115,
     name: 'Cairo Dread Hair Styles',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2565,7 +2664,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 15000
   },
   {
-    id: 118,
+    id: 116,
     name: 'Barbie Culrlz',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2575,7 +2674,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 30000
   },
   {
-    id: 119,
+    id: 117,
     name: 'ULTRA Braid Premium',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2585,7 +2684,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 8000
   },
   {
-    id: 120,
+    id: 118,
     name: 'Mango Wave',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2595,7 +2694,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 25000
   },
   {
-    id: 121,
+    id: 119,
     name: 'ezbraid Finest Premium Hair Braid',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2605,7 +2704,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 8000
   },
   {
-    id: 122,
+    id: 120,
     name: 'Pop Twist Braid',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2615,7 +2714,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 8000
   },
   {
-    id: 123,
+    id: 121,
     name: 'Natural Sleek',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2625,7 +2724,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 10000
   },
   {
-    id: 124,
+    id: 122,
     name: 'Majestic Curls',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2636,7 +2735,7 @@ const PRODUCTS = [
   },
   {
 
-    id: 125,
+    id: 123,
     name: 'Lush',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2647,7 +2746,7 @@ const PRODUCTS = [
   },
   {
 
-    id: 126,
+    id: 124,
     name: 'Aha',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2659,7 +2758,7 @@ const PRODUCTS = [
 
 {
 
-    id: 127,
+    id: 125,
     name: 'Aura',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2669,7 +2768,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 8000
 },
 {
-    id: 128,
+    id: 126,
     name: 'Lush',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2679,7 +2778,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 10000
   },
   {
-    id: 129,
+    id: 127,
     name: 'Havana PLUS',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2689,7 +2788,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 8000
   },
   {
-    id: 130,
+    id: 128,
     name: 'ezbraid 2X',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2699,7 +2798,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 4500
   },
   {
-    id: 131,
+    id: 129,
     name: 'Carribean Curls',
     category: 'Hair & Hair Care',
     categories: ['Hair & Hair Care'],
@@ -2710,7 +2809,7 @@ const PRODUCTS = [
   },
 
   {
-    id: 132,
+    id: 130,
     name: 'Arbutin 7.0 + TXA 4.0 Cream',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair','Sensitive Skin'],
@@ -2720,7 +2819,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 35000
   },
   {
-    id: 133,
+    id: 131,
     name: 'Veet gold Turmeric Super whitening body cream',
     category: 'Lightening',
     categories: ['Lightening'],
@@ -2730,7 +2829,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 23000
   },
   {
-    id: 134,
+    id: 132,
     name: 'Shenic Perfect Legs for all skin types',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair'],
@@ -2740,7 +2839,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 45000
   },
   {
-    id: 135,
+    id: 133,
     name: 'Cosmo BBY Yolk Clarifying Cream',
     category: 'Sensitive Skin',
     categories: ['Sensitive Skin'],
@@ -2750,7 +2849,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 12000
   },
   {
-    id: 136,
+    id: 134,
     name: 'Dr. Rashel Face Peel Mask',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair'],
@@ -2760,7 +2859,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 13000
   },
   {
-    id: 137,
+    id: 135,
     name: 'Dr. Teals Body Lotion Glow & Radiance Citrus',
     category: 'Brightening',
     categories: ['Brightening'],
@@ -2770,7 +2869,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 35000
   },
   {
-    id: 138,
+    id: 136,
     name: 'Jenny Bloom Super Whitening Turmeric Cream',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair'],
@@ -2780,7 +2879,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 18000
   },
   {
-    id: 139,
+    id: 137,
     name: 'Jenny Bloom Activated Charcoal Peel-Off Face Mask',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair'],
@@ -2790,7 +2889,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 12000
   },
   {
-    id: 140,
+    id: 138,
     name: 'Snail Whitening Full Set Collection',
     category: 'Lightening',
     categories: ['Lightening'],
@@ -2800,7 +2899,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 49000
   },
   {
-    id: 141,
+    id: 139,
     name: 'Dr. Teals Body Lotion Glow & Radiance Citrus',
     category: 'Brightening',
     categories: ['Brightening','Natural Products'],
@@ -2810,7 +2909,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 35000
   },
   {
-    id: 142,
+    id: 140,
     name: 'Collagen Snail Whitening Beauty Soap',
     category: 'Personal Hygiene & Grooming',
     categories: ['Lightening','Personal Hygiene & Grooming'],
@@ -2820,7 +2919,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 13000
   },  
   {
-    id: 143,
+    id: 141,
     name: 'Snail Collagen Serum',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair'],
@@ -2830,7 +2929,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 20000
   },
   {
-    id: 144,
+    id: 142,
     name: 'Collagen Snail Whitening Cream',
     category: 'Lightening',
     categories: ['Lightening'],
@@ -2840,7 +2939,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 18000
   },
     {
-    id: 145,
+    id: 143,
     name: 'Naturals- Vitamin C Facial Serum',
     category: 'Natural Products',
     categories: ['Skin Barrier Repair','Natural Products'],
@@ -2850,7 +2949,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 25000
   },
     {
-    id: 146,
+    id: 144,
     name: 'Estelin Spots Fading Face Serum',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair','Sensitive Skin'],
@@ -2860,7 +2959,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 18000
   },
     {
-    id: 147,
+    id: 145,
     name: 'Dark Spot Correcting Glow Serum',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair','Sensitive Skin'],
@@ -2870,7 +2969,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 18000
   },
   {
-    id: 148,
+    id: 146,
     name: 'Seoul 1988 K-Secret Cream',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair'],
@@ -2880,7 +2979,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 60000
   },
   {
-    id: 149,
+    id: 147,
     name: 'LA ROCHE-POSAY Anthelios Ultimate Ultra-Long UVA SPF 50+',
     category: 'Sensitive Skin',
     categories: ['Sensitive Skin'],
@@ -2890,7 +2989,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 60000
   },
   {
-    id: 150,
+    id: 148,
     name: 'Garnier Skin Naturals Bright Complete 30x Vitamin C Face Booster Serum',
     category: 'Brightening',
     categories: ['Brightening'],
@@ -2900,7 +2999,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 55000
   },
   {
-    id: 151,
+    id: 149,
     name: 'Salicylic Acid 2% Face Serum',
     category: 'Sensitive Skin',
     categories: ['Sensitive Skin','Skin Barrier Repair'],
@@ -2910,7 +3009,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 20000
   },
   {
-    id: 152,
+    id: 150,
     name: 'Mooyam Acne Patch (36 Patches in Pack)',
     category: 'Sensitive Skin',
     categories: ['Sensitive Skin'],
@@ -2920,7 +3019,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 55000
   },
   {
-    id: 153,
+    id: 151,
     name: 'Mooyam Acne Face Cream',
     category: 'Sensitive Skin',
     categories: ['Sensitive Skin'],
@@ -2930,7 +3029,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 20000
   },
   {
-    id: 154,
+    id: 152,
     name: 'Seoul 1988 K-Secret Serum',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair'],
@@ -2940,7 +3039,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 35000
   },
   {
-    id: 155,
+    id: 153,
     name: 'Alpha X3 Arbbutin Rapid Whitening Plus Super SPF50+ ',
     category: 'Lightening',
     categories: ['Lightening'],
@@ -2950,7 +3049,7 @@ const PRODUCTS = [
     wsMin: 12, wsPrice: 30000
   },
   {
-    id: 156,
+    id: 154,
     name: 'Laverly Whitening Snail Oil Super SPF50+',
     category: 'Lightening',
     categories: ['Lightening'],
@@ -2960,7 +3059,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 30000
   },
   {
-    id: 157,
+    id: 155,
     name: 'Laverly Slimming Oil Hot 5x Fat-Burner for all Skin types',
     category: 'Natural Products',
     categories: ['Natural Products'],
@@ -2970,7 +3069,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 30000
   },
   {
-    id: 158,
+    id: 156,
     name: 'Laverly Pretty Twins Collagen Whitening Organic Oil Super SPF50+++',
     category: 'Lightening',
     categories: ['Lightening'],
@@ -2980,7 +3079,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 30000
   },
   {
-    id: 159,
+    id: 157,
     name: 'Veet Gold Snail White Miracle Body Corrector & Glowing Oil',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair','Lightening'],
@@ -2990,7 +3089,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 30000
   },
   {
-    id: 160,
+    id: 158,
     name: 'Laverly Kojic Acid Emollient Oil Super SPF15 ',
     category: 'Lightening',
     categories: ['Lightening'],
@@ -3000,7 +3099,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 30000
   },
   {
-    id: 161,
+    id: 159,
     name: 'Medix 5.5 Hyaluronic + Cica Extract Body Oil',
     category: 'Brightening',
     categories: ['Brightening','Skin Barrier Repair'],
@@ -3010,7 +3109,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 25000
   },
   {
-    id: 162,
+    id: 160,
     name: 'Dr. Davey Licorice Root (1000ml) Fluid Extract Glow Body Oil',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair'],
@@ -3020,7 +3119,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 30000
   },
     {
-    id: 163,
+    id: 161,
     name: 'Dr. Davey Licorice Root (200ml) Fluid Extract Glow Body Oil',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair'],
@@ -3030,7 +3129,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 25000
   },
   {
-    id: 164,
+    id: 162,
     name: 'Cosmo Romance Shower Gel',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -3040,7 +3139,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 15000
   },
   {
-    id: 165,
+    id: 163,
     name: 'Cosmo Temptation Green Apple Shower Gel',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming', 'Natural Products'],
@@ -3050,7 +3149,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 15000
   },
   {
-    id: 166,
+    id: 164,
     name: 'Vaseline Overnight Radiance Repair Gluta-Hya Serum Bust Lotion',
     category: 'Sensitive Skin',
     categories: ['Personal Hygiene & Grooming','Skin Barrier Repair','Sensitive Skin'],
@@ -3060,7 +3159,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 20000
   },
   {
-    id: 167,
+    id: 165,
     name: 'Vaseline Flawless Bright Gluta-Hya Serum Body Lotion',
     category: 'Sensitive Skin',
     categories: ['Personal Hygiene & Grooming', 'Skin Barrier Repair', 'Sensitive Skin'],
@@ -3070,7 +3169,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 20000
   },
   {
-    id: 168,
+    id: 166,
     name: 'Vaseline Cocoa Radiant Intensive Care Body Lotion',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming', 'Skin Barrier Repair', 'Sensitive Skin'],
@@ -3080,7 +3179,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 20000
   },
   {
-    id: 169,
+    id: 167,
     name: 'Assorted Face Washes(Cosmo, Cornells & Rexon London)',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -3090,7 +3189,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 15000
   },
   {
-    id: 170,
+    id: 168,
     name: 'Assorted Face Washes(Cornells & Rexon London)',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -3100,7 +3199,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 15000
   },
   {
-    id: 171,
+    id: 169,
     name: 'Assorted Face Washes(Cosmo, Glowboom & Rexon London)',
     category: 'Personal Hygiene & Grooming',
     categories: ['Personal Hygiene & Grooming'],
@@ -3110,7 +3209,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 15000
   },
   {
-    id: 172,
+    id: 170,
     name: 'Dr. Dess Collagen + Argan Oil Firming Body Lotion',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair'],
@@ -3120,7 +3219,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 40000
   },
   {
-    id: 173,
+    id: 171,
     name: 'Anua Niacinamide 10 + TXA 4 Serum',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair'],
@@ -3130,7 +3229,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 60000
   },
   {
-    id: 174,
+    id: 172,
     name: 'Anua Azelaic Acid 15  Intense Calming Serum',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair'],
@@ -3140,7 +3239,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 60000
   },
   {
-    id: 175,
+    id: 173,
     name: 'Eucerin SPF UVB UVA 50+ Sun Protection Cream',
     category: 'Sensitive Skin',
     categories: ['Sensitive Skin'],
@@ -3150,7 +3249,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 40000
   },
    {
-    id: 176,
+    id: 174,
     name: 'Dr. Davey Licorice Root Face Brightening Combo & Daily Care Pack',
     category: 'Sensitive Skin',
     categories: ['Sensitive Skin','Skin Barrier Repair'],
@@ -3160,7 +3259,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 135000
   },
    {
-    id: 177,
+    id: 175,
     name: 'Dr. Davey Licorice Root Body Care & Brightening Combo Pack',
     category: 'Sensitive Skin',
     categories: ['Sensitive Skin','Skin Barrier Repair'],
@@ -3170,7 +3269,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 135000
   },
 {
-  id: 178,
+  id: 176,
     name: 'Epimol-B Plus Oil Hypo-Allergic & Epimol-B Ap Hypo-Allergic Cream Double Pack',
     category: 'Sensitive Skin',
     categories: ['Sensitive Skin','Skin Barrier Repair'],
@@ -3180,7 +3279,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 90000
 },
 {
-  id: 179,
+  id: 177,
     name: 'Dr. Dess Vitamin C Brightening Combo & Body Care Pack',
     category: 'Brightening',
     categories: ['Personal Hygiene & Grooming','Brightening'],
@@ -3190,7 +3289,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 145000
 },
 {
-  id: 180,
+  id: 178,
     name: 'Dr. Dess Anti-Aging Series Collection Set ',
     category: 'Sensitive Skin',
     categories: ['Sensitive Skin'],
@@ -3200,7 +3299,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 160000
 },
 {
-  id: 181,
+  id: 179,
     name: 'Kojic Acid Skin Toning & Anti-Aging Combo Pack',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair','Sensitive Skin'],
@@ -3210,7 +3309,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 170000
 },
   {
-  id: 182,
+  id: 180,
     name: 'The Ordinary Direct Acids Exfoliating Toner',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair','Sensitive Skin'],
@@ -3220,7 +3319,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 60000
 },
   {
-  id: 183,
+  id: 181,
     name: 'Cosmo 10% Lactic Acid Face Serum',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair','Sensitive Skin'],
@@ -3230,7 +3329,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 20000
 },
   {
-  id: 184,
+  id: 182,
     name: 'Face Facts Ceramide Serum',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair'],
@@ -3240,7 +3339,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 28000
 },
   {
-  id: 185,
+  id: 183,
     name: 'Dr. Athea Pro Lab Relief Cream for All Skin Types',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair','Sensitive Skin'],
@@ -3250,7 +3349,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 85000
 },
   {
-  id: 186,
+  id: 184,
     name: 'Arbutin 7.0 + TXA 4.0 Cream SPF 17%',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair','Sensitive Skin'],
@@ -3261,7 +3360,7 @@ const PRODUCTS = [
 },
 {
 
-  id: 187,
+  id: 185,
     name: 'Essential Body Oils for Skin Barrier Repair and Sensitive Skin',
     category: 'Skin Barrier Repair',
     categories: ['Skin Barrier Repair','Sensitive Skin'],
@@ -3271,7 +3370,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 40000
 },
 {
-  id: 188,
+  id: 186,
     name: 'Dr. Dess Vitamin C Body Lotion',
     category: 'Brightening',
     categories: ['Brightening'],
@@ -3281,7 +3380,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 18000
 },
 {
-  id: 189,
+  id: 187,
     name: 'Dr. Dess AHA Body Lotion',
     category: 'Brightening',
     categories: ['Brightening'],
@@ -3291,7 +3390,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 18000
 },
 {
-  id: 190,
+  id: 188,
     name: 'Dr. Dess Vitamin C Brightening Serum with Fruit Extracts',
     category: 'Brightening',
     categories: ['Brightening'],
@@ -3301,7 +3400,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 18000
 },
 {
-  id: 191,
+  id: 189,
     name: 'Dr. Dess Vitamin C Body Essence for All Skin Types',
     category: 'Brightening',
     categories: ['Brightening'],
@@ -3311,7 +3410,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 18000
 },
 {
-  id: 192,
+  id: 190,
     name: 'Dr. Davey Licorice Root Sun Block Cream',
     category: 'Sensitive Skin',
     categories: ['Sensitive Skin','Skin Barrier Repair'],
@@ -3321,7 +3420,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 25000
 },
   {
-  id: 193,
+  id: 191,
     name: 'Madagascar Centella Serum Hyalu-cica First Ampoule',
     category: 'Sensitive Skin',
     categories: ['Sensitive Skin','Skin Barrier Repair'],
@@ -3331,7 +3430,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 50000
 },
   {
-  id: 194,
+  id: 192,
     name: 'Madagascar Centella Toning Toner',
     category: 'Sensitive Skin',
     categories: ['Sensitive Skin','Skin Barrier Repair'],
@@ -3341,7 +3440,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 45000
 },
 {
-  id: 195,
+  id: 193,
     name: 'Medicube Centella Collagen Jelly Cream',
     category: 'Sensitive Skin',
     categories: ['Sensitive Skin','Skin Barrier Repair'],
@@ -3351,7 +3450,7 @@ const PRODUCTS = [
     wsMin: 6, wsPrice: 85000
 },
 {
-  id: 196,
+  id: 194,
     name: 'Medicube Ultra-light Pink Peptide Serum',
     category: 'Sensitive Skin',
     categories: ['Sensitive Skin','Skin Barrier Repair'],
@@ -4403,6 +4502,19 @@ function initViewTabs() {
   syncViewFromHash();
 }
 
+const ENQUIRY_STATEMENTS = [
+  { key: 'a', label: 'I have oily skin' },
+  { key: 'b', label: 'I have acne' },
+  { key: 'c', label: 'I have dry and dull skin' },
+  { key: 'd', label: 'I have an even skin tone' },
+  { key: 'e', label: 'I have wrinkles' },
+  { key: 'f', label: 'I have pigmentation' },
+  { key: 'g', label: 'I suffer from redness and sensitivity' },
+  { key: 'h', label: 'I have brown spots from sun damage' },
+  { key: 'i', label: 'I have sensitive skin that reacts to certain cosmetic or personal care products and environmental changes.' },
+  { key: 'j', label: 'Others; specify' },
+];
+
 const ENQUIRY_ERROR_MAP = {
   skinType: { field: null, group: 'enq-skin-type-group', error: 'enq-skin-type-error' },
   concerns: { field: null, group: 'enq-concerns-group', error: 'enq-concerns-error' },
@@ -4412,6 +4524,8 @@ const ENQUIRY_ERROR_MAP = {
   usesProducts: { field: null, group: 'enq-uses-products-group', error: 'enq-uses-products-error' },
   currentProducts: { field: 'enq-current-products', error: 'enq-current-products-error' },
   pastTreatments: { field: 'enq-past-treatments', error: 'enq-past-treatments-error' },
+  statements: { field: null, group: 'enq-statements-group', error: 'enq-statements-error' },
+  otherSpecify: { field: 'enq-other-specify', error: 'enq-other-specify-error' },
   name: { field: 'enq-name', error: 'enq-name-error' },
   phone: { field: 'enq-phone', error: 'enq-phone-error' },
   email: { field: 'enq-email', error: 'enq-email-error' },
@@ -4429,6 +4543,7 @@ const ENQUIRY_CONTROL_KEYS = {
   'enq-phone': 'phone',
   'enq-email': 'email',
   'enq-location': 'location',
+  'enq-other-specify': 'otherSpecify',
   'enq-consent': 'consent',
 };
 
@@ -4439,6 +4554,7 @@ const ENQUIRY_GROUP_CONTROLS = {
   'enq-sunscreen': 'sunscreen',
   'enq-uses-products': 'usesProducts',
   'enq-contact': 'contact',
+  'enq-statements': 'statements',
 };
 
 let enquirySubmitting = false;
@@ -4467,6 +4583,10 @@ function normalizeEnquiryPhone(raw) {
 
 function readEnquiryForm() {
   const value = (id) => String($(id)?.value ?? '');
+  const statements = {};
+  ENQUIRY_STATEMENTS.forEach(({ key }) => {
+    statements[key] = getCheckedValue(`enq-statement-${key}`);
+  });
   return {
     skinType: getCheckedValue('enq-skin-type'),
     concerns: getCheckedValues('enq-concerns'),
@@ -4477,6 +4597,8 @@ function readEnquiryForm() {
     currentProducts: cleanText(value('enq-current-products')),
     routineFrequency: value('enq-routine-frequency'),
     pastTreatments: cleanText(value('enq-past-treatments')),
+    statements,
+    otherSpecify: cleanText(value('enq-other-specify')),
     name: cleanText(value('enq-name')),
     phoneRaw: value('enq-phone').trim(),
     phone: normalizeEnquiryPhone(value('enq-phone')),
@@ -4522,6 +4644,19 @@ function getEnquiryFieldError(key) {
   }
   if (key === 'pastTreatments') {
     if (data.pastTreatments.length > 300) return 'Please use 300 characters or fewer.';
+    return '';
+  }
+  if (key === 'statements') {
+    const unanswered = ENQUIRY_STATEMENTS
+      .filter(({ key: statementKey }) => !data.statements[statementKey])
+      .map(({ key: statementKey }) => statementKey.toUpperCase());
+    if (unanswered.length) return `Please answer yes or no for ${unanswered.join(', ')}.`;
+    return '';
+  }
+  if (key === 'otherSpecify') {
+    if (data.statements.j !== 'Yes') return '';
+    if (!data.otherSpecify) return 'Please specify the other statement that applies to you.';
+    if (data.otherSpecify.length > 150) return 'Please use 150 characters or fewer.';
     return '';
   }
   if (key === 'name') {
@@ -4617,6 +4752,15 @@ function focusEnquiryError(key) {
     document.querySelector('input[name="enq-uses-products"]')?.focus();
     return;
   }
+  if (key === 'statements') {
+    const firstUnanswered = ENQUIRY_STATEMENTS.find(({ key: statementKey }) => !getCheckedValue(`enq-statement-${statementKey}`));
+    if (firstUnanswered) document.querySelector(`input[name="enq-statement-${firstUnanswered.key}"]`)?.focus();
+    return;
+  }
+  if (key === 'otherSpecify') {
+    $('enq-other-specify')?.focus();
+    return;
+  }
   if (key === 'contact') {
     document.querySelector('input[name="enq-contact"]')?.focus();
     return;
@@ -4628,6 +4772,19 @@ function focusEnquiryError(key) {
   }
   if (config?.group) {
     $(config.group)?.querySelector('input, select, textarea, button')?.focus();
+  }
+}
+
+function syncOtherSpecify() {
+  const wrap = $('enq-other-specify-wrap');
+  const input = $('enq-other-specify');
+  const isYes = getCheckedValue('enq-statement-j') === 'Yes';
+  if (wrap) wrap.classList.toggle('hidden', !isYes);
+  if (!input) return;
+  input.disabled = !isYes;
+  if (!isYes) {
+    input.value = '';
+    setEnquiryFieldError('otherSpecify', '');
   }
 }
 
@@ -4680,7 +4837,15 @@ function buildEnquiryMessage(data) {
     '*2. ROUTINE & HISTORY*',
     ...routineLines,
     '',
-    '*3. CUSTOMER DETAILS*',
+    '*3. SKIN CARE QUESTIONNAIRE*',
+    'Statements that apply:',
+    ...ENQUIRY_STATEMENTS.map(({ key, label }) => {
+      const answer = data.statements[key];
+      if (key === 'j' && answer === 'Yes') return `J. Others; specify: Yes — ${data.otherSpecify}`;
+      return `${key.toUpperCase()}. ${label}: ${answer}`;
+    }),
+    '',
+    '*4. CUSTOMER DETAILS*',
     `Name: ${data.name}`,
     `Phone: ${data.phone}`,
   ];
@@ -4729,6 +4894,7 @@ function cleanupEnquiryForm() {
   hideEnquirySuccess();
   setEnquirySubmitting(false);
   syncEnquiryContactRequirement();
+  syncOtherSpecify();
   syncCurrentProducts();
 }
 
@@ -4767,10 +4933,15 @@ function validateEnquiryControl(target) {
   if (!(target instanceof HTMLElement)) return;
   let key = ENQUIRY_CONTROL_KEYS[target.id];
   if (ENQUIRY_GROUP_CONTROLS[target.name]) key = ENQUIRY_GROUP_CONTROLS[target.name];
+  if (/^enq-statement-[a-j]$/.test(target.name)) key = 'statements';
   if (!key) return;
   if (key === 'usesProducts') {
     setEnquiryFieldError('usesProducts', '');
     syncCurrentProducts();
+    return;
+  }
+  if (key === 'statements') {
+    setEnquiryFieldError('statements', '');
     return;
   }
   if (key === 'skinType' || key === 'concerns' || key === 'goals' || key === 'sunscreen') {
@@ -4800,6 +4971,7 @@ function initEnquiryForm() {
   form.addEventListener('change', (event) => {
     if (!(event.target instanceof HTMLElement)) return;
     if (!event.target.matches('select, input[type="checkbox"], input[type="radio"]')) return;
+    if (event.target.name === 'enq-statement-j') syncOtherSpecify();
     validateEnquiryControl(event.target);
   });
 
@@ -4807,7 +4979,8 @@ function initEnquiryForm() {
     if (!(event.target instanceof HTMLElement)) return;
     const target = event.target;
     const key = ENQUIRY_CONTROL_KEYS[target.id]
-      || ENQUIRY_GROUP_CONTROLS[target.name];
+      || ENQUIRY_GROUP_CONTROLS[target.name]
+      || (/^enq-statement-[a-j]$/.test(target.name) ? 'statements' : '');
     if (key) setEnquiryFieldError(key, '');
     if (key === 'contact') syncEnquiryContactRequirement();
   });
@@ -4825,6 +4998,7 @@ function initEnquiryForm() {
   });
 
   syncEnquiryContactRequirement();
+  syncOtherSpecify();
   syncCurrentProducts();
 }
 
