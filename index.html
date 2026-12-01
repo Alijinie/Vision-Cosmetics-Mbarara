@@ -447,7 +447,7 @@
         <div class="rounded-2xl border border-white/80 bg-white p-1.5 shadow-[0_20px_45px_-30px_rgba(88,28,45,.55)]">
           <div class="relative aspect-[4/3] overflow-hidden rounded-[1.1rem] bg-rose-50">
             <img src="images/body.webp" alt="Dr. Dess brightening face cream at Vision Cosmetics Mbarara" width="246" height="252" loading="eager" decoding="async" class="h-full w-full object-cover">
-            <span class="absolute bottom-2 left-2 rounded-full bg-white/90 px-2 py-1 text-[8px] font-extrabold uppercase tracking-wide text-stone-700 backdrop-blur">Body Care</span>
+            <span class="absolute bottom-2 left-2 rounded-full bg-white/90 px-2 py-1 text-[8px] font-extrabold uppercase tracking-wide text-stone-700 backdrop-blur">Brightening</span>
           </div>
         </div>
         <div class="flex flex-col justify-between rounded-2xl bg-gradient-to-br from-rose-600 via-rose-700 to-fuchsia-700 p-4 text-white shadow-lg shadow-rose-700/25">
@@ -932,7 +932,7 @@
               <div class="flex flex-wrap items-start justify-between gap-2 border-b border-stone-100 pb-4">
                 <div>
                   <h3 class="font-display text-base font-extrabold text-stone-900">Skin care assessment form</h3>
-                  <p class="mt-1 text-[11px] leading-5 text-stone-500">Complete the five short steps below so we can understand your skin and recommend the right products. Fields marked <span class="font-bold text-rose-600">*</span> are required.</p>
+                  <p class="mt-1 text-[11px] leading-5 text-stone-500">Complete the four short steps below so we can understand your skin and recommend the right products. Fields marked <span class="font-bold text-rose-600">*</span> are required.</p>
                 </div>
                 <span class="rounded-full bg-emerald-50 px-2.5 py-1 text-[9px] font-extrabold uppercase tracking-[0.12em] text-emerald-700">Sends via WhatsApp</span>
               </div>
@@ -1063,115 +1063,7 @@
                 </fieldset>
 
                 <fieldset class="border-t border-stone-100 pt-5">
-                  <legend class="font-display text-sm font-extrabold text-stone-900">3. Skin care questionnaire</legend>
-                  <p class="mt-1 text-[11px] leading-5 text-stone-500">Please tick yes or no for every statement. Fields marked <span class="font-bold text-rose-600">*</span> are required.</p>
-
-                  <div id="enq-statements-group" class="mt-4" role="group" aria-labelledby="enq-statements-label" aria-describedby="enq-statements-error">
-                    <p id="enq-statements-label" class="text-xs font-bold leading-5 text-stone-800">Which, if any, of the following statements applies to you? <span class="text-rose-600">*</span></p>
-                    <p class="mt-1 text-[10px] leading-4 text-stone-400">Tick yes or no for every statement.</p>
-                    <div class="mt-3 space-y-2">
-                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
-                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-                          <p id="enq-statement-a-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">A.</span> I have oily skin</p>
-                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-a-label">
-                            <label class="choice-pill"><input type="radio" name="enq-statement-a" value="Yes" class="form-check"> <span>Yes</span></label>
-                            <label class="choice-pill"><input type="radio" name="enq-statement-a" value="No" class="form-check"> <span>No</span></label>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
-                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-                          <p id="enq-statement-b-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">B.</span> I have acne</p>
-                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-b-label">
-                            <label class="choice-pill"><input type="radio" name="enq-statement-b" value="Yes" class="form-check"> <span>Yes</span></label>
-                            <label class="choice-pill"><input type="radio" name="enq-statement-b" value="No" class="form-check"> <span>No</span></label>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
-                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-                          <p id="enq-statement-c-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">C.</span> I have dry and dull skin</p>
-                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-c-label">
-                            <label class="choice-pill"><input type="radio" name="enq-statement-c" value="Yes" class="form-check"> <span>Yes</span></label>
-                            <label class="choice-pill"><input type="radio" name="enq-statement-c" value="No" class="form-check"> <span>No</span></label>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
-                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-                          <p id="enq-statement-d-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">D.</span> I have an even skin tone</p>
-                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-d-label">
-                            <label class="choice-pill"><input type="radio" name="enq-statement-d" value="Yes" class="form-check"> <span>Yes</span></label>
-                            <label class="choice-pill"><input type="radio" name="enq-statement-d" value="No" class="form-check"> <span>No</span></label>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
-                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-                          <p id="enq-statement-e-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">E.</span> I have wrinkles</p>
-                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-e-label">
-                            <label class="choice-pill"><input type="radio" name="enq-statement-e" value="Yes" class="form-check"> <span>Yes</span></label>
-                            <label class="choice-pill"><input type="radio" name="enq-statement-e" value="No" class="form-check"> <span>No</span></label>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
-                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-                          <p id="enq-statement-f-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">F.</span> I have pigmentation</p>
-                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-f-label">
-                            <label class="choice-pill"><input type="radio" name="enq-statement-f" value="Yes" class="form-check"> <span>Yes</span></label>
-                            <label class="choice-pill"><input type="radio" name="enq-statement-f" value="No" class="form-check"> <span>No</span></label>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
-                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-                          <p id="enq-statement-g-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">G.</span> I suffer from redness and sensitivity</p>
-                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-g-label">
-                            <label class="choice-pill"><input type="radio" name="enq-statement-g" value="Yes" class="form-check"> <span>Yes</span></label>
-                            <label class="choice-pill"><input type="radio" name="enq-statement-g" value="No" class="form-check"> <span>No</span></label>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
-                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-                          <p id="enq-statement-h-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">H.</span> I have brown spots from sun damage</p>
-                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-h-label">
-                            <label class="choice-pill"><input type="radio" name="enq-statement-h" value="Yes" class="form-check"> <span>Yes</span></label>
-                            <label class="choice-pill"><input type="radio" name="enq-statement-h" value="No" class="form-check"> <span>No</span></label>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
-                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-                          <p id="enq-statement-i-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">I.</span> I have sensitive skin that reacts to certain cosmetic or personal care products and environmental changes.</p>
-                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-i-label">
-                            <label class="choice-pill"><input type="radio" name="enq-statement-i" value="Yes" class="form-check"> <span>Yes</span></label>
-                            <label class="choice-pill"><input type="radio" name="enq-statement-i" value="No" class="form-check"> <span>No</span></label>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="rounded-xl border border-stone-200 bg-white px-3 py-2.5">
-                        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-                          <p id="enq-statement-j-label" class="text-[11px] font-semibold leading-5 text-stone-700"><span class="font-extrabold text-stone-400">J.</span> Others; specify</p>
-                          <div class="flex shrink-0 items-center gap-1.5" role="radiogroup" aria-labelledby="enq-statement-j-label">
-                            <label class="choice-pill"><input type="radio" name="enq-statement-j" value="Yes" class="form-check"> <span>Yes</span></label>
-                            <label class="choice-pill"><input type="radio" name="enq-statement-j" value="No" class="form-check"> <span>No</span></label>
-                          </div>
-                        </div>
-                        <div id="enq-other-specify-wrap" class="mt-2 hidden">
-                          <label for="enq-other-specify" class="block text-[10px] font-extrabold uppercase tracking-[0.14em] text-stone-600">Please specify <span class="text-rose-600">*</span></label>
-                          <input type="text" id="enq-other-specify" name="otherSpecify" maxlength="150" placeholder="e.g. Another skin concern" class="form-control mt-1.5" aria-describedby="enq-other-specify-error" disabled>
-                          <p id="enq-other-specify-error" class="field-error" role="alert"></p>
-                        </div>
-                      </div>
-                    </div>
-                    <p id="enq-statements-error" class="field-error" role="alert"></p>
-                  </div>
-                </fieldset>
-
-                <fieldset class="border-t border-stone-100 pt-5">
-                  <legend class="font-display text-sm font-extrabold text-stone-900">4. Your details</legend>
+                  <legend class="font-display text-sm font-extrabold text-stone-900">3. Your details</legend>
                   <div class="mt-3 grid gap-4 sm:grid-cols-2">
                     <div>
                       <label for="enq-name" class="block text-[10px] font-extrabold uppercase tracking-[0.14em] text-stone-600">Full name <span class="text-rose-600">*</span></label>
@@ -1229,7 +1121,7 @@
                 </fieldset>
 
                 <fieldset class="border-t border-stone-100 pt-5">
-                  <legend class="font-display text-sm font-extrabold text-stone-900">5. Before you send</legend>
+                  <legend class="font-display text-sm font-extrabold text-stone-900">4. Before you send</legend>
                   <div class="mt-3">
                     <label class="flex cursor-pointer items-start gap-2.5 rounded-xl border border-stone-200 bg-stone-50/60 p-3 text-[11px] leading-5 text-stone-600">
                       <input type="checkbox" id="enq-consent" name="consent" class="form-check" aria-describedby="enq-consent-error" required>
@@ -4502,19 +4394,6 @@ function initViewTabs() {
   syncViewFromHash();
 }
 
-const ENQUIRY_STATEMENTS = [
-  { key: 'a', label: 'I have oily skin' },
-  { key: 'b', label: 'I have acne' },
-  { key: 'c', label: 'I have dry and dull skin' },
-  { key: 'd', label: 'I have an even skin tone' },
-  { key: 'e', label: 'I have wrinkles' },
-  { key: 'f', label: 'I have pigmentation' },
-  { key: 'g', label: 'I suffer from redness and sensitivity' },
-  { key: 'h', label: 'I have brown spots from sun damage' },
-  { key: 'i', label: 'I have sensitive skin that reacts to certain cosmetic or personal care products and environmental changes.' },
-  { key: 'j', label: 'Others; specify' },
-];
-
 const ENQUIRY_ERROR_MAP = {
   skinType: { field: null, group: 'enq-skin-type-group', error: 'enq-skin-type-error' },
   concerns: { field: null, group: 'enq-concerns-group', error: 'enq-concerns-error' },
@@ -4524,8 +4403,6 @@ const ENQUIRY_ERROR_MAP = {
   usesProducts: { field: null, group: 'enq-uses-products-group', error: 'enq-uses-products-error' },
   currentProducts: { field: 'enq-current-products', error: 'enq-current-products-error' },
   pastTreatments: { field: 'enq-past-treatments', error: 'enq-past-treatments-error' },
-  statements: { field: null, group: 'enq-statements-group', error: 'enq-statements-error' },
-  otherSpecify: { field: 'enq-other-specify', error: 'enq-other-specify-error' },
   name: { field: 'enq-name', error: 'enq-name-error' },
   phone: { field: 'enq-phone', error: 'enq-phone-error' },
   email: { field: 'enq-email', error: 'enq-email-error' },
@@ -4543,7 +4420,6 @@ const ENQUIRY_CONTROL_KEYS = {
   'enq-phone': 'phone',
   'enq-email': 'email',
   'enq-location': 'location',
-  'enq-other-specify': 'otherSpecify',
   'enq-consent': 'consent',
 };
 
@@ -4554,7 +4430,6 @@ const ENQUIRY_GROUP_CONTROLS = {
   'enq-sunscreen': 'sunscreen',
   'enq-uses-products': 'usesProducts',
   'enq-contact': 'contact',
-  'enq-statements': 'statements',
 };
 
 let enquirySubmitting = false;
@@ -4583,10 +4458,6 @@ function normalizeEnquiryPhone(raw) {
 
 function readEnquiryForm() {
   const value = (id) => String($(id)?.value ?? '');
-  const statements = {};
-  ENQUIRY_STATEMENTS.forEach(({ key }) => {
-    statements[key] = getCheckedValue(`enq-statement-${key}`);
-  });
   return {
     skinType: getCheckedValue('enq-skin-type'),
     concerns: getCheckedValues('enq-concerns'),
@@ -4597,8 +4468,6 @@ function readEnquiryForm() {
     currentProducts: cleanText(value('enq-current-products')),
     routineFrequency: value('enq-routine-frequency'),
     pastTreatments: cleanText(value('enq-past-treatments')),
-    statements,
-    otherSpecify: cleanText(value('enq-other-specify')),
     name: cleanText(value('enq-name')),
     phoneRaw: value('enq-phone').trim(),
     phone: normalizeEnquiryPhone(value('enq-phone')),
@@ -4644,19 +4513,6 @@ function getEnquiryFieldError(key) {
   }
   if (key === 'pastTreatments') {
     if (data.pastTreatments.length > 300) return 'Please use 300 characters or fewer.';
-    return '';
-  }
-  if (key === 'statements') {
-    const unanswered = ENQUIRY_STATEMENTS
-      .filter(({ key: statementKey }) => !data.statements[statementKey])
-      .map(({ key: statementKey }) => statementKey.toUpperCase());
-    if (unanswered.length) return `Please answer yes or no for ${unanswered.join(', ')}.`;
-    return '';
-  }
-  if (key === 'otherSpecify') {
-    if (data.statements.j !== 'Yes') return '';
-    if (!data.otherSpecify) return 'Please specify the other statement that applies to you.';
-    if (data.otherSpecify.length > 150) return 'Please use 150 characters or fewer.';
     return '';
   }
   if (key === 'name') {
@@ -4752,15 +4608,6 @@ function focusEnquiryError(key) {
     document.querySelector('input[name="enq-uses-products"]')?.focus();
     return;
   }
-  if (key === 'statements') {
-    const firstUnanswered = ENQUIRY_STATEMENTS.find(({ key: statementKey }) => !getCheckedValue(`enq-statement-${statementKey}`));
-    if (firstUnanswered) document.querySelector(`input[name="enq-statement-${firstUnanswered.key}"]`)?.focus();
-    return;
-  }
-  if (key === 'otherSpecify') {
-    $('enq-other-specify')?.focus();
-    return;
-  }
   if (key === 'contact') {
     document.querySelector('input[name="enq-contact"]')?.focus();
     return;
@@ -4772,19 +4619,6 @@ function focusEnquiryError(key) {
   }
   if (config?.group) {
     $(config.group)?.querySelector('input, select, textarea, button')?.focus();
-  }
-}
-
-function syncOtherSpecify() {
-  const wrap = $('enq-other-specify-wrap');
-  const input = $('enq-other-specify');
-  const isYes = getCheckedValue('enq-statement-j') === 'Yes';
-  if (wrap) wrap.classList.toggle('hidden', !isYes);
-  if (!input) return;
-  input.disabled = !isYes;
-  if (!isYes) {
-    input.value = '';
-    setEnquiryFieldError('otherSpecify', '');
   }
 }
 
@@ -4837,15 +4671,7 @@ function buildEnquiryMessage(data) {
     '*2. ROUTINE & HISTORY*',
     ...routineLines,
     '',
-    '*3. SKIN CARE QUESTIONNAIRE*',
-    'Statements that apply:',
-    ...ENQUIRY_STATEMENTS.map(({ key, label }) => {
-      const answer = data.statements[key];
-      if (key === 'j' && answer === 'Yes') return `J. Others; specify: Yes — ${data.otherSpecify}`;
-      return `${key.toUpperCase()}. ${label}: ${answer}`;
-    }),
-    '',
-    '*4. CUSTOMER DETAILS*',
+    '*3. CUSTOMER DETAILS*',
     `Name: ${data.name}`,
     `Phone: ${data.phone}`,
   ];
@@ -4894,7 +4720,6 @@ function cleanupEnquiryForm() {
   hideEnquirySuccess();
   setEnquirySubmitting(false);
   syncEnquiryContactRequirement();
-  syncOtherSpecify();
   syncCurrentProducts();
 }
 
@@ -4933,15 +4758,10 @@ function validateEnquiryControl(target) {
   if (!(target instanceof HTMLElement)) return;
   let key = ENQUIRY_CONTROL_KEYS[target.id];
   if (ENQUIRY_GROUP_CONTROLS[target.name]) key = ENQUIRY_GROUP_CONTROLS[target.name];
-  if (/^enq-statement-[a-j]$/.test(target.name)) key = 'statements';
   if (!key) return;
   if (key === 'usesProducts') {
     setEnquiryFieldError('usesProducts', '');
     syncCurrentProducts();
-    return;
-  }
-  if (key === 'statements') {
-    setEnquiryFieldError('statements', '');
     return;
   }
   if (key === 'skinType' || key === 'concerns' || key === 'goals' || key === 'sunscreen') {
@@ -4971,7 +4791,6 @@ function initEnquiryForm() {
   form.addEventListener('change', (event) => {
     if (!(event.target instanceof HTMLElement)) return;
     if (!event.target.matches('select, input[type="checkbox"], input[type="radio"]')) return;
-    if (event.target.name === 'enq-statement-j') syncOtherSpecify();
     validateEnquiryControl(event.target);
   });
 
@@ -4979,8 +4798,7 @@ function initEnquiryForm() {
     if (!(event.target instanceof HTMLElement)) return;
     const target = event.target;
     const key = ENQUIRY_CONTROL_KEYS[target.id]
-      || ENQUIRY_GROUP_CONTROLS[target.name]
-      || (/^enq-statement-[a-j]$/.test(target.name) ? 'statements' : '');
+      || ENQUIRY_GROUP_CONTROLS[target.name];
     if (key) setEnquiryFieldError(key, '');
     if (key === 'contact') syncEnquiryContactRequirement();
   });
@@ -4998,7 +4816,6 @@ function initEnquiryForm() {
   });
 
   syncEnquiryContactRequirement();
-  syncOtherSpecify();
   syncCurrentProducts();
 }
 
